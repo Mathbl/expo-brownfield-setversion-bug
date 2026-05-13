@@ -1,0 +1,660 @@
+Resolved build configuration
+ - Build variant: Release
+ - Library: brownfield
+ - Verbose: true
+ - Dry run: false
+ - Tasks:
+   - publishBrownfieldReleasePublicationToMavenLocal
+
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors
+> Task :gradle-plugin:settings-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:compileKotlin
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar
+> Task :gradle-plugin:settings-plugin:compileKotlin
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:classes
+> Task :gradle-plugin:settings-plugin:jar
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugins:publish:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors
+> Task :expo-module-gradle-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:pluginDescriptors
+> Task :gradle-plugins:publish:pluginDescriptors
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources
+> Task :gradle-plugins:publish:processResources
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors
+> Task :gradle-plugin:react-native-gradle-plugin:processResources
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:classes
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:jar
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar
+
+> Task :gradle-plugins:publish:compileKotlin
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/gradle-plugins/publish/src/main/kotlin/expo/modules/plugin/extensions.kt:291:24 Unchecked cast of 'Any?' to 'MutableList<MutableMap<String, Any>>'.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/gradle-plugins/publish/src/main/kotlin/expo/modules/plugin/prebuilts.kt:18:38 This synthetic property is based on the getter function 'fun isEmpty(): Boolean' from Kotlin. In the future, synthetic properties will be available only if the base getter function came from Java. Consider replacing this property access with a 'isEmpty()' function call.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/gradle-plugins/publish/src/main/kotlin/expo/modules/plugin/publishing.kt:25:9 Condition is always 'false'.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/gradle-plugins/publish/src/main/kotlin/expo/modules/plugin/publishing.kt:25:56 Condition is always 'false'.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/gradle-plugins/publish/src/main/kotlin/expo/modules/plugin/publishing.kt:55:36 This synthetic property is based on the getter function 'fun isEmpty(): Boolean' from Kotlin. In the future, synthetic properties will be available only if the base getter function came from Java. Consider replacing this property access with a 'isEmpty()' function call.
+
+> Task :gradle-plugins:publish:compileJava NO-SOURCE
+> Task :gradle-plugins:publish:classes
+> Task :gradle-plugins:publish:jar
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:classes
+> Task :gradle-plugin:react-native-gradle-plugin:jar
+
+> Task :expo-module-gradle-plugin:compileKotlin
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-modules-core/expo-module-gradle-plugin/src/main/kotlin/expo/modules/plugin/android/AndroidLibraryExtension.kt:9:24 'var targetSdk: Int?' is deprecated. Will be removed from library DSL in v9.0. Use testOptions.targetSdk or/and lint.targetSdk instead.
+
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes
+> Task :expo-module-gradle-plugin:jar
+
+> Configure project :
+[32m[ExpoRootProject][0m Using the following versions:
+  - buildTools:  [32m36.0.0[0m
+  - minSdk:      [32m24[0m
+  - compileSdk:  [32m36[0m
+  - targetSdk:   [32m36[0m
+  - ndk:         [32m27.1.12297006[0m
+  - kotlin:      [32m2.1.20[0m
+  - ksp:         [32m2.1.20-2.0.1[0m
+
+> Configure project :app
+ ℹ️  [33mApplying gradle plugin[0m '[32mexpo-max-sdk-override-plugin[0m'
+  [expo-max-sdk-override-plugin] This plugin will find all permissions declared with `android:maxSdkVersion`. If there exists a declaration with the `android:maxSdkVersion` annotation and another one without, the plugin will remove the annotation from the final merged manifest. In order to see a log with the changes run a clean build of the app.
+Skipping app as it is not a project which should be published
+
+> Task :gradle-plugins:brownfield:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugins:brownfield:pluginDescriptors
+> Task :gradle-plugins:brownfield:processResources
+> Task :gradle-plugins:brownfield:compileKotlin
+> Task :gradle-plugins:brownfield:compileJava NO-SOURCE
+> Task :gradle-plugins:brownfield:classes
+> Task :gradle-plugins:brownfield:jar
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-log-box[0m (55.0.12)
+  - [32mexpo-brownfield[0m (55.0.23)
+  - [32mexpo-constants[0m (55.0.16)
+  - [32mexpo-json-utils[0m (55.0.2)
+  - [32mexpo-manifests[0m (55.0.17)
+
+> Configure project :expo-modules-core
+Linking react-native-worklets native libs into expo-modules-core build tasks
+task ':react-native-worklets:mergeDebugNativeLibs'
+task ':react-native-worklets:mergeReleaseNativeLibs'
+
+> Configure project :expo
+  - [32mexpo-modules-core[0m (55.0.25)
+  - [33m[📦][0m [32mexpo-dom-webview[0m (55.0.6)
+  - [33m[📦][0m [32mexpo-asset[0m (55.0.17)
+  - [33m[📦][0m [32mexpo-device[0m (55.0.17)
+  - [33m[📦][0m [32mexpo-file-system[0m (55.0.20)
+  - [33m[📦][0m [32mexpo-font[0m (55.0.7)
+  - [33m[📦][0m [32mexpo-image[0m (55.0.10)
+  - [33m[📦][0m [32mexpo-keep-awake[0m (55.0.8)
+  - [33m[📦][0m [32mexpo-linking[0m (55.0.15)
+  - [33m[📦][0m [32mexpo-router[0m (55.0.14)
+  - [33m[📦][0m [32mexpo-splash-screen[0m (55.0.21)
+  - [33m[📦][0m [32mexpo-system-ui[0m (55.0.18)
+  - [33m[📦][0m [32mexpo-web-browser[0m (55.0.16)
+
+
+> Configure project :brownfield
+Resolved React Native version: 0.83.6
+Resolved Hermes version: 0.14.1
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/android/brownfield/build.gradle.kts:52:3: 'fun LibraryExtension.kotlinOptions(configure: Action<KotlinJvmOptions>): Unit' is deprecated. The kotlinOptions types are deprecated, please migrate to the compilerOptions types. More details are here: https://kotl.in/u1r8ln.
+
+> Task :expo-brownfield:preBuild UP-TO-DATE
+> Task :expo-manifests:preBuild UP-TO-DATE
+> Task :expo-json-utils:preBuild UP-TO-DATE
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :expo-log-box:preBuild UP-TO-DATE
+> Task :expo:generatePackagesList
+> Task :expo:preBuild
+> Task :expo:preReleaseBuild
+> Task :app:generateAutolinkingNewArchitectureFiles
+> Task :expo:mergeReleaseShaders
+> Task :expo:compileReleaseShaders NO-SOURCE
+> Task :expo:generateReleaseAssets UP-TO-DATE
+> Task :expo:mergeReleaseAssets
+> Task :expo-brownfield:preReleaseBuild UP-TO-DATE
+> Task :react-native-reanimated:assertMinimalReactNativeVersionTask
+> Task :react-native-reanimated:assertNewArchitectureEnabledTask SKIPPED
+> Task :react-native-worklets:assertMinimalReactNativeVersionTask
+> Task :react-native-worklets:assertNewArchitectureEnabledTask SKIPPED
+> Task :app:generateAutolinkingPackageList
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint
+> Task :expo-brownfield:mergeReleaseShaders
+> Task :expo-brownfield:compileReleaseShaders NO-SOURCE
+> Task :expo-brownfield:generateReleaseAssets UP-TO-DATE
+> Task :expo-brownfield:mergeReleaseAssets
+> Task :expo-json-utils:preReleaseBuild UP-TO-DATE
+> Task :expo-json-utils:mergeReleaseShaders
+> Task :expo-json-utils:compileReleaseShaders NO-SOURCE
+> Task :expo-json-utils:generateReleaseAssets UP-TO-DATE
+> Task :expo-json-utils:mergeReleaseAssets
+> Task :expo-log-box:preReleaseBuild UP-TO-DATE
+> Task :react-native-reanimated:assertWorkletsVersionTask
+> Task :expo-log-box:mergeReleaseShaders
+> Task :expo-log-box:compileReleaseShaders NO-SOURCE
+> Task :expo-log-box:generateReleaseAssets UP-TO-DATE
+> Task :expo-log-box:mergeReleaseAssets
+> Task :expo-manifests:preReleaseBuild UP-TO-DATE
+> Task :expo-manifests:mergeReleaseShaders
+> Task :expo-manifests:compileReleaseShaders NO-SOURCE
+> Task :expo-manifests:generateReleaseAssets UP-TO-DATE
+> Task :expo-manifests:mergeReleaseAssets
+> Task :expo-modules-core:preReleaseBuild UP-TO-DATE
+> Task :expo-modules-core:mergeReleaseShaders
+> Task :expo-modules-core:compileReleaseShaders NO-SOURCE
+> Task :expo-modules-core:generateReleaseAssets UP-TO-DATE
+> Task :expo-modules-core:mergeReleaseAssets
+> Task :expo:mergeReleaseJniLibFolders
+> Task :expo:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo:copyReleaseJniLibsProjectOnly
+> Task :expo-brownfield:mergeReleaseJniLibFolders
+> Task :expo-brownfield:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-brownfield:copyReleaseJniLibsProjectOnly
+> Task :expo-json-utils:mergeReleaseJniLibFolders
+> Task :expo-json-utils:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-json-utils:copyReleaseJniLibsProjectOnly
+> Task :expo-log-box:mergeReleaseJniLibFolders
+> Task :expo-log-box:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-log-box:copyReleaseJniLibsProjectOnly
+> Task :expo-manifests:mergeReleaseJniLibFolders
+> Task :expo-manifests:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-manifests:copyReleaseJniLibsProjectOnly
+> Task :expo-modules-core:mergeReleaseJniLibFolders
+> Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-worklets:generateCodegenSchemaFromJavaScript
+> Task :react-native-gesture-handler:generateCodegenSchemaFromJavaScript
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript
+> Task :expo:generateReleaseBuildConfig
+> Task :react-native-keyboard-controller:generateCodegenSchemaFromJavaScript
+> Task :expo:generateReleaseResValues
+> Task :react-native-reanimated:generateCodegenSchemaFromJavaScript
+> Task :expo:generateReleaseResources
+
+> Task :brownfield:generateCodegenSchemaFromJavaScript
+No modules to process in combine-js-to-schema-cli. If this is unexpected, please check if you set up your NativeComponent correctly. See combine-js-to-schema.js for how codegen finds modules.
+
+> Task :brownfield:copyAutolinkingSources
+> Task :expo:packageReleaseResources
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript
+
+> Task :expo-constants:createExpoConfig
+The NODE_ENV environment variable is required but was not specified. Ensure the project is bundled with Expo CLI or NODE_ENV is set. Using only .env.local and .env
+
+> Task :expo-constants:preBuild
+> Task :expo-constants:preReleaseBuild
+> Task :brownfield:generateCodegenArtifactsFromSchema
+> Task :brownfield:preBuild
+> Task :react-native-reanimated:generateCodegenArtifactsFromSchema
+> Task :react-native-worklets:generateCodegenArtifactsFromSchema
+> Task :brownfield:generateBrownfieldHostAppManifestRelease
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoAssetlocalDefaultPublication
+> Task :react-native-gesture-handler:generateCodegenArtifactsFromSchema
+> Task :react-native-gesture-handler:preBuild
+> Task :react-native-gesture-handler:preReleaseBuild
+> Task :expo-constants:mergeReleaseShaders
+> Task :expo-constants:compileReleaseShaders NO-SOURCE
+> Task :expo-constants:generateReleaseAssets UP-TO-DATE
+> Task :react-native-gesture-handler:mergeReleaseShaders
+> Task :react-native-gesture-handler:compileReleaseShaders NO-SOURCE
+> Task :react-native-gesture-handler:generateReleaseAssets UP-TO-DATE
+> Task :react-native-gesture-handler:mergeReleaseAssets
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema
+> Task :react-native-safe-area-context:preBuild
+> Task :react-native-safe-area-context:preReleaseBuild
+> Task :react-native-keyboard-controller:generateCodegenArtifactsFromSchema
+> Task :react-native-keyboard-controller:preBuild
+> Task :react-native-keyboard-controller:preReleaseBuild
+> Task :expo:parseReleaseLocalResources
+> Task :react-native-gesture-handler:mergeReleaseJniLibFolders
+> Task :expo-brownfield:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-safe-area-context:mergeReleaseShaders
+> Task :brownfield:publishPublishPrebuiltExpoAssetlocalDefaultPublicationToMavenLocal
+> Task :react-native-safe-area-context:compileReleaseShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateReleaseAssets UP-TO-DATE
+> Task :react-native-keyboard-controller:mergeReleaseShaders
+> Task :react-native-keyboard-controller:compileReleaseShaders NO-SOURCE
+> Task :react-native-keyboard-controller:generateReleaseAssets UP-TO-DATE
+> Task :expo-constants:mergeReleaseAssets
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoDevicelocalDefaultPublication
+> Task :react-native-safe-area-context:mergeReleaseAssets
+> Task :expo-brownfield:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:mergeReleaseJniLibFolders
+> Task :react-native-safe-area-context:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-brownfield:generateReleaseResValues
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectOnly
+> Task :expo-json-utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-brownfield:generateReleaseResources
+> Task :expo:generateReleaseRFile
+> Task :expo-modules-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-json-utils:generateReleaseBuildConfig
+> Task :brownfield:publishPublishPrebuiltExpoDevicelocalDefaultPublicationToMavenLocal
+> Task :expo-modules-core:generateReleaseBuildConfig
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoDomWebviewlocalDefaultPublication
+> Task :expo-json-utils:generateReleaseResValues
+> Task :expo-modules-core:generateReleaseResValues
+> Task :expo-json-utils:generateReleaseResources
+> Task :expo-modules-core:generateReleaseResources
+> Task :expo-brownfield:packageReleaseResources
+> Task :expo-brownfield:parseReleaseLocalResources
+> Task :expo-brownfield:generateReleaseRFile
+> Task :expo-manifests:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-manifests:generateReleaseBuildConfig
+> Task :expo-manifests:generateReleaseResValues
+> Task :expo-manifests:generateReleaseResources
+> Task :brownfield:publishPublishPrebuiltExpoDomWebviewlocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoFileSystemlocalDefaultPublication
+> Task :expo-manifests:packageReleaseResources
+> Task :expo-manifests:parseReleaseLocalResources
+> Task :expo-manifests:generateReleaseRFile
+> Task :brownfield:publishPublishPrebuiltExpoFileSystemlocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoFontlocalDefaultPublication
+> Task :expo-manifests:javaPreCompileRelease
+> Task :expo-brownfield:javaPreCompileRelease
+> Task :expo-log-box:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-log-box:generateReleaseBuildConfig
+> Task :expo-log-box:generateReleaseResValues
+> Task :expo-log-box:generateReleaseResources
+> Task :expo-log-box:packageReleaseResources
+> Task :expo-modules-core:packageReleaseResources
+> Task :expo-log-box:parseReleaseLocalResources
+> Task :expo-log-box:generateReleaseRFile
+> Task :expo-log-box:javaPreCompileRelease
+> Task :brownfield:publishPublishPrebuiltExpoFontlocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoImagelocalDefaultPublication
+> Task :expo:javaPreCompileRelease
+> Task :react-native-gesture-handler:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateCodegenArtifactsFromSchema
+> Task :react-native-screens:preBuild
+> Task :react-native-screens:preReleaseBuild
+> Task :react-native-gesture-handler:generateReleaseBuildConfig
+> Task :react-native-screens:mergeReleaseShaders
+> Task :react-native-screens:compileReleaseShaders NO-SOURCE
+> Task :react-native-screens:generateReleaseAssets UP-TO-DATE
+> Task :expo-modules-core:parseReleaseLocalResources
+> Task :expo-modules-core:javaPreCompileRelease
+> Task :react-native-screens:mergeReleaseAssets
+> Task :react-native-keyboard-controller:mergeReleaseAssets
+> Task :react-native-gesture-handler:generateReleaseResValues
+> Task :react-native-keyboard-controller:mergeReleaseJniLibFolders
+> Task :react-native-keyboard-controller:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-gesture-handler:generateReleaseResources
+> Task :react-native-keyboard-controller:copyReleaseJniLibsProjectOnly
+> Task :react-native-keyboard-controller:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-modules-core:generateReleaseRFile
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :brownfield:publishPublishPrebuiltExpoImagelocalDefaultPublicationToMavenLocal
+> Task :expo-json-utils:packageReleaseResources
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoKeepAwakelocalDefaultPublication
+> Task :react-native-keyboard-controller:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:generateReleaseBuildConfig
+> Task :react-native-keyboard-controller:generateReleaseResValues
+> Task :expo-json-utils:parseReleaseLocalResources
+> Task :expo-json-utils:javaPreCompileRelease
+> Task :react-native-safe-area-context:generateReleaseResValues
+> Task :react-native-safe-area-context:generateReleaseResources
+> Task :react-native-gesture-handler:packageReleaseResources
+> Task :react-native-gesture-handler:parseReleaseLocalResources
+> Task :expo-json-utils:generateReleaseRFile
+> Task :expo:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-gesture-handler:generateReleaseRFile
+> Task :react-native-safe-area-context:packageReleaseResources
+> Task :brownfield:publishPublishPrebuiltExpoKeepAwakelocalDefaultPublicationToMavenLocal
+> Task :react-native-gesture-handler:javaPreCompileRelease
+> Task :expo:extractDeepLinksForAarRelease
+> Task :react-native-safe-area-context:parseReleaseLocalResources
+> Task :expo-brownfield:stripReleaseDebugSymbols NO-SOURCE
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoLinkinglocalDefaultPublication
+> Task :react-native-keyboard-controller:generateReleaseResources
+> Task :expo:prepareLintJarForPublish
+> Task :expo-brownfield:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:javaPreCompileRelease
+> Task :expo:prepareReleaseArtProfile
+> Task :expo-brownfield:extractDeepLinksForAarRelease
+> Task :expo-brownfield:prepareLintJarForPublish
+> Task :expo-brownfield:prepareReleaseArtProfile
+> Task :react-native-safe-area-context:generateReleaseRFile
+> Task :react-native-worklets:prepareWorkletsHeadersForPrefabs
+> Task :react-native-worklets:preBuild
+> Task :react-native-worklets:preReleaseBuild
+> Task :react-native-worklets:mergeReleaseShaders
+> Task :react-native-worklets:compileReleaseShaders NO-SOURCE
+> Task :react-native-worklets:generateReleaseAssets UP-TO-DATE
+> Task :brownfield:publishPublishPrebuiltExpoLinkinglocalDefaultPublicationToMavenLocal
+> Task :react-native-worklets:mergeReleaseAssets
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoRouterlocalDefaultPublication
+> Task :expo-brownfield:processReleaseManifest
+> Task :expo:processReleaseManifest
+> Task :expo-brownfield:writeReleaseAarMetadata
+> Task :expo:writeReleaseAarMetadata
+> Task :brownfield:publishPublishPrebuiltExpoRouterlocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoSplashScreenlocalDefaultPublication
+> Task :react-native-keyboard-controller:packageReleaseResources
+> Task :brownfield:publishPublishPrebuiltExpoSplashScreenlocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoSystemUilocalDefaultPublication
+> Task :expo-brownfield:sourceReleaseJar
+> Task :brownfield:publishPublishPrebuiltExpoSystemUilocalDefaultPublicationToMavenLocal
+> Task :brownfield:generatePomFileForPublishPrebuiltExpoWebBrowserlocalDefaultPublication
+
+> Task :app:createBundleReleaseJsAndAssets
+Using src/app as the root directory for Expo Router.
+
+> Task :brownfield:publishPublishPrebuiltExpoWebBrowserlocalDefaultPublicationToMavenLocal
+> Task :brownfield:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :brownfield:prepareLintJarForPublish
+> Task :expo:sourceReleaseJar
+> Task :expo-constants:mergeReleaseJniLibFolders
+> Task :expo-constants:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-constants:copyReleaseJniLibsProjectOnly
+> Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-constants:generateReleaseBuildConfig
+> Task :expo-constants:generateReleaseResValues
+> Task :expo-constants:generateReleaseResources
+> Task :expo-constants:packageReleaseResources
+> Task :expo-constants:parseReleaseLocalResources
+> Task :expo:generatePomFileForBrownfieldReleasePublication
+> Task :expo-constants:generateReleaseRFile
+> Task :expo-brownfield:generatePomFileForBrownfieldReleasePublication
+> Task :expo-constants:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-constants:javaPreCompileRelease
+> Task :expo-json-utils:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-keyboard-controller:parseReleaseLocalResources
+> Task :expo-constants:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-json-utils:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-constants:extractDeepLinksForAarRelease
+> Task :expo-json-utils:extractDeepLinksForAarRelease
+> Task :expo-constants:prepareLintJarForPublish
+> Task :expo-json-utils:prepareLintJarForPublish
+> Task :react-native-keyboard-controller:javaPreCompileRelease
+> Task :expo-log-box:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-constants:prepareReleaseArtProfile
+> Task :expo-json-utils:prepareReleaseArtProfile
+> Task :expo-log-box:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-log-box:extractDeepLinksForAarRelease
+> Task :expo-log-box:prepareLintJarForPublish
+> Task :expo-log-box:prepareReleaseArtProfile
+> Task :react-native-keyboard-controller:generateReleaseRFile
+> Task :expo-constants:processReleaseManifest
+> Task :expo-log-box:processReleaseManifest
+> Task :expo-constants:writeReleaseAarMetadata
+> Task :expo-json-utils:processReleaseManifest
+> Task :expo-json-utils:writeReleaseAarMetadata
+> Task :expo-log-box:writeReleaseAarMetadata
+> Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs
+> Task :react-native-reanimated:preBuild
+> Task :react-native-reanimated:preReleaseBuild
+> Task :expo-constants:sourceReleaseJar
+> Task :react-native-reanimated:mergeReleaseShaders
+> Task :react-native-reanimated:compileReleaseShaders NO-SOURCE
+> Task :react-native-reanimated:generateReleaseAssets UP-TO-DATE
+> Task :expo-constants:generatePomFileForBrownfieldReleasePublication
+> Task :expo-manifests:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-log-box:sourceReleaseJar
+> Task :expo-log-box:generatePomFileForBrownfieldReleasePublication
+> Task :expo-modules-core:extractDeepLinksForAarRelease
+> Task :expo-modules-core:prepareLintJarForPublish
+> Task :expo-manifests:extractDeepLinksForAarRelease
+> Task :expo-json-utils:sourceReleaseJar
+> Task :react-native-reanimated:mergeReleaseAssets
+> Task :expo-json-utils:generatePomFileForBrownfieldReleasePublication
+> Task :expo-manifests:prepareReleaseArtProfile
+> Task :expo-manifests:processReleaseManifest
+> Task :expo-manifests:writeReleaseAarMetadata
+
+> Task :app:createBundleReleaseJsAndAssets
+React Compiler enabled
+Starting Metro Bundler
+
+
+> Task :expo-manifests:sourceReleaseJar
+> Task :expo-manifests:generatePomFileForBrownfieldReleasePublication
+> Task :expo-modules-core:prepareReleaseArtProfile
+
+> Task :expo-modules-core:processReleaseManifest
+/Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-modules-core/android/src/main/AndroidManifest.xml:8:9-11:45 Warning:
+	meta-data#com.facebook.soloader.enabled@android:value was tagged at AndroidManifest.xml:8 to replace other declarations but no other declaration present
+
+> Task :expo-modules-core:writeReleaseAarMetadata
+> Task :expo-manifests:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-gesture-handler:extractDeepLinksForAarRelease
+> Task :react-native-gesture-handler:prepareLintJarForPublish
+> Task :react-native-gesture-handler:prepareReleaseArtProfile
+> Task :expo-manifests:prepareLintJarForPublish
+> Task :react-native-reanimated:mergeReleaseJniLibFolders
+> Task :react-native-reanimated:generateReleaseBuildConfig
+> Task :react-native-gesture-handler:writeReleaseAarMetadata
+> Task :react-native-reanimated:generateReleaseResValues
+> Task :react-native-reanimated:generateReleaseResources
+> Task :react-native-reanimated:packageReleaseResources
+> Task :expo-modules-core:sourceReleaseJar
+> Task :react-native-gesture-handler:processReleaseManifest
+> Task :react-native-reanimated:parseReleaseLocalResources
+> Task :expo-modules-core:generatePomFileForBrownfieldReleasePublication
+> Task :react-native-safe-area-context:stripReleaseDebugSymbols NO-SOURCE
+
+> Task :app:createBundleReleaseJsAndAssets
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:extractDeepLinksForAarRelease
+> Task :react-native-reanimated:javaPreCompileRelease
+> Task :react-native-safe-area-context:prepareReleaseArtProfile
+
+> Task :react-native-safe-area-context:processReleaseManifest
+package="com.th3rdwave.safeareacontext" found in source AndroidManifest.xml: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.th3rdwave.safeareacontext" from the source AndroidManifest.xml: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+
+> Task :react-native-safe-area-context:writeReleaseAarMetadata
+> Task :react-native-safe-area-context:sourceReleaseJar
+
+> Task :react-native-safe-area-context:generatePomFileForBrownfieldReleasePublication
+Maven publication 'brownfieldRelease' pom metadata warnings (silence with 'suppressPomMetadataWarningsFor(variant)'):
+  - Variant releaseVariantBrownfieldReleaseRuntimePublication:
+      -  contains dependencies that will produce a pom file that cannot be consumed by a Maven client.
+          - com.facebook.react:react-native:+ declared with a Maven incompatible version notation
+These issues indicate information that is lost in the published 'pom' metadata file, which may be an issue if the published library is consumed by an old Gradle version or Apache Maven.
+The 'module' metadata file, which is used by Gradle 6+ is not affected.
+
+> Task :react-native-safe-area-context:prepareLintJarForPublish
+> Task :react-native-reanimated:extractDeepLinksForAarRelease
+> Task :react-native-reanimated:prepareLintJarForPublish
+> Task :react-native-reanimated:prepareReleaseArtProfile
+> Task :react-native-reanimated:generateReleaseRFile
+> Task :react-native-reanimated:processReleaseJavaRes NO-SOURCE
+
+> Task :react-native-safe-area-context:compileReleaseKotlin
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:9:8 'class UIManagerModule : ReactContextBaseJavaModule, OnBatchCompleteListener, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:50:54 'class UIManagerModule : ReactContextBaseJavaModule, OnBatchCompleteListener, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:59:23 'val uiImplementation: UIImplementation!' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:9:32 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:110:61 'class NativeViewHierarchyOptimizer : Any' is deprecated. Deprecated in Java.
+
+> Task :brownfield:generatePomFileForBrownfieldReleasePublication
+> Task :react-native-reanimated:mergeReleaseJavaResource
+> Task :react-native-reanimated:writeReleaseAarMetadata
+> Task :react-native-reanimated:processReleaseManifest
+> Task :react-native-gesture-handler:sourceReleaseJar
+> Task :react-native-reanimated:sourceReleaseJar
+> Task :react-native-reanimated:generatePomFileForBrownfieldReleasePublication
+
+> Task :react-native-gesture-handler:generatePomFileForBrownfieldReleasePublication
+Maven publication 'brownfieldRelease' pom metadata warnings (silence with 'suppressPomMetadataWarningsFor(variant)'):
+  - Variant releaseVariantBrownfieldReleaseRuntimePublication:
+      -  contains dependencies that will produce a pom file that cannot be consumed by a Maven client.
+          - com.facebook.react:react-native:+ declared with a Maven incompatible version notation
+These issues indicate information that is lost in the published 'pom' metadata file, which may be an issue if the published library is consumed by an old Gradle version or Apache Maven.
+The 'module' metadata file, which is used by Gradle 6+ is not affected.
+
+> Task :react-native-keyboard-controller:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-keyboard-controller:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-keyboard-controller:extractDeepLinksForAarRelease
+> Task :react-native-keyboard-controller:prepareLintJarForPublish
+> Task :react-native-keyboard-controller:prepareReleaseArtProfile
+> Task :react-native-keyboard-controller:writeReleaseAarMetadata
+
+> Task :react-native-keyboard-controller:processReleaseManifest
+package="com.reactnativekeyboardcontroller" found in source AndroidManifest.xml: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.reactnativekeyboardcontroller" from the source AndroidManifest.xml: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/AndroidManifest.xml.
+
+> Task :react-native-keyboard-controller:sourceReleaseJar
+
+> Task :react-native-keyboard-controller:generatePomFileForBrownfieldReleasePublication
+Maven publication 'brownfieldRelease' pom metadata warnings (silence with 'suppressPomMetadataWarningsFor(variant)'):
+  - Variant releaseVariantBrownfieldReleaseRuntimePublication:
+      -  contains dependencies that will produce a pom file that cannot be consumed by a Maven client.
+          - com.facebook.react:react-android:+ declared with a Maven incompatible version notation
+These issues indicate information that is lost in the published 'pom' metadata file, which may be an issue if the published library is consumed by an old Gradle version or Apache Maven.
+The 'module' metadata file, which is used by Gradle 6+ is not affected.
+
+> Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+> Task :react-native-safe-area-context:extractReleaseAnnotations
+> Task :react-native-safe-area-context:mergeReleaseGeneratedProguardFiles
+> Task :react-native-safe-area-context:mergeReleaseConsumerProguardFiles
+> Task :react-native-safe-area-context:bundleLibCompileToJarRelease
+> Task :react-native-safe-area-context:processReleaseJavaRes
+> Task :react-native-safe-area-context:mergeReleaseJavaResource
+> Task :react-native-safe-area-context:syncReleaseLibJars
+> Task :react-native-safe-area-context:bundleReleaseAar
+> Task :react-native-safe-area-context:generateMetadataFileForBrownfieldReleasePublication
+> Task :react-native-safe-area-context:setRNDependencyVersionInModuleFilebrownfieldRelease
+> Task :react-native-safe-area-context:removeRNDependencyFromModuleFilebrownfieldRelease
+> Task :react-native-safe-area-context:publishBrownfieldReleasePublicationToMavenLocal
+
+> Task :react-native-keyboard-controller:compileReleaseKotlin
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/fabric/java/com/reactnativekeyboardcontroller/OverKeyboardViewManager.kt:3:8 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/fabric/java/com/reactnativekeyboardcontroller/OverKeyboardViewManager.kt:29:44 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/fabric/java/com/reactnativekeyboardcontroller/OverKeyboardViewManager.kt:31:48 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/extensions/EditText.kt:69:42 Unchecked cast of 'ArrayList<*>' to 'ArrayList<TextWatcher>'.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/interactive/KeyboardAnimationController.kt:89:16 'static fun getWindowInsetsController(p0: View): WindowInsetsControllerCompat?' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:4:8 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:69:7 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:71:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:73:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:75:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:77:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:79:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:81:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/managers/KeyboardControllerViewManagerImpl.kt:83:9 'object MapBuilder : Any' is deprecated. Use Kotlin's built-in collections extensions.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/modal/ModalAttachedWatcher.kt:29:111 'val DEFAULT: Int' is deprecated. UIManagerType.DEFAULT will be deleted in the next release of React Native. Use [LEGACY] instead.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/modules/statusbar/StatusBarManagerCompatModuleImpl.kt:70:38 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/modules/statusbar/StatusBarManagerCompatModuleImpl.kt:73:20 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/modules/statusbar/StatusBarManagerCompatModuleImpl.kt:78:18 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/EdgeToEdgeReactViewGroup.kt:152:83 'static field FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardHostShadowNode.kt:3:8 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardHostShadowNode.kt:4:8 'class ReactShadowNodeImpl : Any, ReactShadowNode<ReactShadowNodeImpl!>' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardHostShadowNode.kt:15:45 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardHostShadowNode.kt:22:12 'class ReactShadowNodeImpl : Any, ReactShadowNode<ReactShadowNodeImpl!>' is deprecated. Deprecated in Java.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:13:8 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:79:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'left'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:80:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'top'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:81:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'right'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:82:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'bottom'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:132:9 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:152:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'w'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:153:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'h'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:154:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'oldw'. This may cause problems when calling this function with named arguments.
+w: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/react-native-keyboard-controller/android/src/main/java/com/reactnativekeyboardcontroller/views/overlay/OverKeyboardViewGroup.kt:155:5 The corresponding parameter in the supertype 'ReactViewGroup' is named 'oldh'. This may cause problems when calling this function with named arguments.
+
+> Task :react-native-keyboard-controller:compileReleaseJavaWithJavac
+> Task :react-native-keyboard-controller:extractReleaseAnnotations
+> Task :react-native-keyboard-controller:mergeReleaseGeneratedProguardFiles
+> Task :react-native-keyboard-controller:mergeReleaseConsumerProguardFiles
+> Task :react-native-keyboard-controller:processReleaseJavaRes
+> Task :react-native-keyboard-controller:bundleLibCompileToJarRelease
+> Task :react-native-keyboard-controller:mergeReleaseJavaResource
+> Task :react-native-keyboard-controller:syncReleaseLibJars
+> Task :react-native-keyboard-controller:bundleReleaseAar
+> Task :react-native-keyboard-controller:generateMetadataFileForBrownfieldReleasePublication
+> Task :react-native-keyboard-controller:setRNDependencyVersionInModuleFilebrownfieldRelease
+> Task :react-native-keyboard-controller:removeRNDependencyFromModuleFilebrownfieldRelease
+> Task :react-native-keyboard-controller:publishBrownfieldReleasePublicationToMavenLocal FAILED
+
+> Task :app:createBundleReleaseJsAndAssets
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Android node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 73.6% (580/704)
+Android node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96.1% (1366/1404)
+Android Bundled 8078ms node_modules/expo-router/entry.js (1438 modules)
+Writing bundle output to: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/android/app/build/generated/assets/react/release/index.android.bundle
+Writing sourcemap output to: /Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/android/app/build/intermediates/sourcemaps/react/release/index.android.bundle.packager.map
+Copying 47 asset files
+Done writing bundle output
+Done writing sourcemap output
+
+> Task :react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-worklets:configureCMakeRelWithDebInfo[arm64-v8a]
+
+[Incubating] Problems report is available at: file:///Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':react-native-keyboard-controller:publishBrownfieldReleasePublicationToMavenLocal'.
+> Failed to publish publication 'brownfieldRelease' to repository 'mavenLocal'
+   > Invalid publication 'brownfieldRelease': POM file is invalid. Check any modifications you have made to the POM file.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 2s
+327 actionable tasks: 327 executed
+/Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/cli/build/utils/spinner.js:24
+        throw new Error(errorMessage);
+              ^
+
+Error: Running task: publishBrownfieldReleasePublicationToMavenLocal failed
+    at withSpinner (/Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/cli/build/utils/spinner.js:24:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async buildAndroid (/Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/cli/build/commands/build-android.js:12:9)
+    at async Command.<anonymous> (/Users/mathbl/Projects/expo-brownfield-setversion-bug-repro/app/node_modules/expo-brownfield/cli/build/index.js:26:5)
+
+Node.js v22.22.2
